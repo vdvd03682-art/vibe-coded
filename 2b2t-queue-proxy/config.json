@@ -1,0 +1,10 @@
+{
+  "username": "phor1se",
+  "targetHost": "connect.2b2t.org",
+  "targetPort": 25565,
+  "localPort": 25565,
+  "discordWebhook": "https://discord.com/api/webhooks/1508232625758797956/MReKzl33slm7DvbDP17751I6pEwWx4OgafduG2PBylyynYR1sQDwTZ5WInrQx8_Lw_Os",
+  "notificationThreshold": 10,
+  "alertOnJoin": true,
+  "discordUpdateInterval": 15
+}
